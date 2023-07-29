@@ -1,0 +1,1 @@
+``ssh-keygen -I /path/to/known_hosts -R "host-ip"``
