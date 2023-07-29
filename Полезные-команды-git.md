@@ -1,0 +1,1 @@
+`git checkout -b new_branch_name` - создание и переключение на ветку **new_branch_name**
