@@ -1,1 +1,1 @@
-``ssh-keygen -I /path/to/known_hosts -R "host-ip"`` - удаляет информацию о хосте **host-ip** из **known_hosts**
+``ssh-keygen -I /path/to/known_hosts -R "<host-ip>"`` - удаляет информацию о хосте **\<host-ip\>** из **\`known_hosts\`**
